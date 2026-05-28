@@ -84,6 +84,14 @@ LANG_SIGNATURES: dict[str, list[str]] = {
         r"data\s+class\s+\w+",
         r":\s*\w+\s*\?",
     ],
+    "Ruby": [
+    r"def\s+\w+",
+    r"puts\s*",
+    r"\.each\s*do",
+    r"require\s+['\"]",
+    r"end\b",
+    r"attr_accessor"
+    ]
 }
 
 
