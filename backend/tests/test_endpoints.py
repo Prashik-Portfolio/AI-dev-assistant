@@ -265,6 +265,12 @@ def test_ruby_language_detection():
     d = r.json()
     assert d["language"] == "Ruby"
 
+def test_go_language_detection():
+    r = client.post("/explanation/", json={"code": """package main import "fmt" func main() {message := "Hello" fmt.Println(message)}"""},)
+
+    assert r.status_code == 200
+    d = r.json()
+    assert d["language"] == "Go"
 
 # ── Cyclomatic Complexity ─────────────────────────────────────────────────────
 def test_explanation_cyclomatic_fields_present():

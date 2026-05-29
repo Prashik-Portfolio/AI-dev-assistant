@@ -91,7 +91,16 @@ LANG_SIGNATURES: dict[str, list[str]] = {
     r"require\s+['\"]",
     r"end\b",
     r"attr_accessor"
-    ]
+    ],
+
+    "Go": [
+    r"\bfunc\s+\w+\s*\(",
+    r"\bpackage\s+\w+",
+    r"\bimport\s+\"",
+    r"fmt\.Print",
+    r"\bgo\s+func\b",
+    r":="
+    ],
 }
 
 
